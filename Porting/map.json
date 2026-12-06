@@ -19,7 +19,8 @@
     "sources": [
       "Sources/SwiftAIByteDance/ByteDanceImageModel.swift",
       "Sources/SwiftAIByteDance/ByteDanceMediaModels.swift",
-      "Sources/SwiftAIByteDance/ByteDanceProvider.swift"
+      "Sources/SwiftAIByteDance/ByteDanceProvider.swift",
+      "Sources/SwiftAIByteDance/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIByteDanceTests/ByteDanceAsyncVideoUpstreamParityTests.swift",

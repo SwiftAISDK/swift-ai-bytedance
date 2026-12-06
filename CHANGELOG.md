@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0
+## 1.2.0
 
-- Adds the Seedream `ByteDanceImageModel`; video references are routed by media type; the stale user-agent suffix is removed.
-  Compatibility: Source-compatible; changes are additive. Request bodies, results, warnings and errors change to match the reviewed upstream package.
+- Expose model capability descriptions and retain ByteDance’s own Swift request identity. Upstream evidence reviewed against @ai-sdk/bytedance 2.0.93.
+  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.1.0 to 1.9.0.

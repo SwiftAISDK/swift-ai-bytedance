@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-bytedance",
-  "version": "1.1.0",
-  "releaseID": "upstream-parity-20261116",
+  "version": "1.2.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "1c457dea36be42376a6853aecd5c48ffc4942178",
-    "baseCommit": "1c457dea36be42376a6853aecd5c48ffc4942178",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "d7b8f52add7828d7e9ed20418fe072e7db03e75483a168bb7f5c34e9d2a04a13"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.1.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "upstream-parity-20261116",
-      "notes": "Adds the Seedream `ByteDanceImageModel`; video references are routed by media type; the stale user-agent suffix is removed.",
-      "compatibility": "Source-compatible; changes are additive. Request bodies, results, warnings and errors change to match the reviewed upstream package."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose model capability descriptions and retain ByteDance’s own Swift request identity. Upstream evidence reviewed against @ai-sdk/bytedance 2.0.93.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.1.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-bytedance",
   "upstream": [
     {
       "name": "@ai-sdk/bytedance",
-      "reviewedVersion": "2.0.86",
+      "reviewedVersion": "2.0.93",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.byteDance`, `ByteDanceVideoModel`, `AsyncVideoModel`, `ByteDanceProviderTests.swift`, `ByteDanceAsyncVideoUpstreamParityTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-11-01 delta: Docs/Archive/WeeklyUpstreamAudit20261101.json; 2026-11-08 delta: Docs/Archive/WeeklyUpstreamAudit20261108.json; 2026-11-14 delta: Docs/Archive/WeeklyUpstreamAudit20261114.json; 2026-11-15 delta: Docs/Archive/WeeklyUpstreamAudit20261115.json",
+      "evidence": "`AIProviders.byteDance`, `ByteDanceVideoModel`, `AsyncVideoModel`, `ByteDanceProviderTests.swift`, `ByteDanceAsyncVideoUpstreamParityTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-FydDCwFGsylQtwe+HK6OGb5owEJ0a6s6BnTdpgTQMJJKRUevi1Qyx64enLhdtp/mwJQAk/K6m4DmlwM8sSXC1w==",
-      "sourceRef": "npm:@ai-sdk/bytedance@2.0.86",
-      "testRef": "0e8e0543aeda7d4dd4ce6eade0d5b7d5a43644c1",
+      "archiveIntegrity": "sha512-lj8lG8zSc3XeUahIZICxhzQZ46d8AuFcZVAvNhUFXrSTZpA70y/7ugde/6ZB9gJzILWXuy0/cFpYM4Z0+1PW4g==",
+      "sourceRef": "npm:@ai-sdk/bytedance@2.0.93",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-15: published source/declarations and exact matching-release tests reviewed separately. Native delta scenarios, per-file dispositions, unchanged-catalog evidence and explicit remaining gaps are recorded in Docs/Archive/WeeklyUpstreamAudit20261115.json. Required checks remain a separate gate; no full-package/live-service parity claim."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,7 +58,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-bytedance/Porting/map.json",
-      "sha256": "c427d2a8a042fd77f12ec103d9dc9abae728b241bd1df4353f439722850a1dbf"
+      "sha256": "154882aa253baf92c3bc4851c036fca8a14ce5c6735284e7aabfbbbc0fe2e651"
     },
     {
       "canonicalPath": "Packages/swift-ai-bytedance/README.md",
@@ -75,6 +75,10 @@
     {
       "canonicalPath": "Packages/swift-ai-bytedance/Sources/SwiftAIByteDance/ByteDanceProvider.swift",
       "sha256": "4bfa2860fa086ec143ac762a24afe39789959e5f082dfaacf20ded671cf8184f"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-bytedance/Sources/SwiftAIByteDance/PublishedModelCapabilities.swift",
+      "sha256": "ae90db28a013b007e036c7273500b5530f26aac48ff290f51d60d80a7a4171a5"
     },
     {
       "canonicalPath": "Packages/swift-ai-bytedance/Tests/SwiftAIByteDanceTests/ByteDanceAsyncVideoUpstreamParityTests.swift",

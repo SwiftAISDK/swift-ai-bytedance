@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0
+## 1.3.0
 
-- Expose model capability descriptions and retain ByteDance’s own Swift request identity. Upstream evidence reviewed against @ai-sdk/bytedance 2.0.93.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.1.0 to 1.9.0.
+- Support Seedance 2.5 and 2.6, audio references, video task selection, MOV and resolved input counts.
+  Compatibility: Legacy task IDs remain readable. New operations carry resolvedInputs. Requires SwiftAI core 2.0.0.

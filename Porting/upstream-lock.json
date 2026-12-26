@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/bytedance",
-      "reviewedVersion": "2.0.93",
+      "reviewedVersion": "2.0.105",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.byteDance`, `ByteDanceVideoModel`, `AsyncVideoModel`, `ByteDanceProviderTests.swift`, `ByteDanceAsyncVideoUpstreamParityTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-bytedance/Porting/map.json and the package test suite. Matching-release comparison for 2.0.97 to 2.0.105.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-lj8lG8zSc3XeUahIZICxhzQZ46d8AuFcZVAvNhUFXrSTZpA70y/7ugde/6ZB9gJzILWXuy0/cFpYM4Z0+1PW4g==",
-      "sourceRef": "npm:@ai-sdk/bytedance@2.0.93",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-LZm48bEMElYmlRmAIP/loXw/eQHKKCJ5ngXSNMJIxA2XfhV4Nie4gxzkbGGredN/P6L6+2GJcAlPe/vnX75EJw==",
+      "sourceRef": "npm:@ai-sdk/bytedance@2.0.105",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Route audio references, add Seedance 2.5 and 2.6 media options and retain resolved reference counts across operation resume. Report MOV and output dimensions."
     }
   ]
 }
